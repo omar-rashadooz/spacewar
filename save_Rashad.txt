@@ -1,0 +1,11 @@
+name Rashad
+rank DIAMOND
+coins 49482
+total_score 401930
+best_score 374092
+best_round 75
+runs 5
+bosses_defeated 16
+selected_ship 4
+owned 1 1 1 1 1
+levels 5 5 5 5 5
